@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in Tilde doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time! Everything here is public — please don't post your license key or private file names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced?
+      placeholder: |
+        1. Open a file panel on …
+        2. Press …
+        3. …
+  - type: input
+    id: version
+    attributes:
+      label: Tilde version
+      description: Tilde › About Tilde. Filled in for you by Help › Report a Bug… in Tilde.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS and Mac
+      description: For example "macOS 26.1, MacBook Pro M3".
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, a crash report (Console › Crash Reports), or your config.toml if it matters.

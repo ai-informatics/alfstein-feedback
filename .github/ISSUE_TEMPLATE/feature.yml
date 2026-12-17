@@ -1,0 +1,16 @@
+name: Feature request
+description: An idea that would make Tilde better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The task or the problem, in your own words — how you'd use it matters more than how it should look.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Tilde help?
+      description: Your idea, and how other file managers do it if you know one.
