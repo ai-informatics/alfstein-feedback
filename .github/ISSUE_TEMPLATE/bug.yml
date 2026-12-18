@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in Tilde doesn't work as it should.
+description: Something in Alfstein doesn't work as it should.
 labels: [bug]
 body:
   - type: markdown
@@ -24,8 +24,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Tilde version
-      description: Tilde › About Tilde. Filled in for you by Help › Report a Bug… in Tilde.
+      label: Alfstein version
+      description: Alfstein › About Alfstein. Filled in for you by Help › Report a Bug… in Alfstein.
     validations:
       required: true
   - type: input

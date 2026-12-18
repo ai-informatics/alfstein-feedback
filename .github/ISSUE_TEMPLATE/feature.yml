@@ -1,5 +1,5 @@
 name: Feature request
-description: An idea that would make Tilde better.
+description: An idea that would make Alfstein better.
 labels: [enhancement]
 body:
   - type: textarea
@@ -12,5 +12,5 @@ body:
   - type: textarea
     id: idea
     attributes:
-      label: How could Tilde help?
+      label: How could Alfstein help?
       description: Your idea, and how other file managers do it if you know one.
